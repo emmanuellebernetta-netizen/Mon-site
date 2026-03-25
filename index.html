@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio - Emmanuelle-Dominique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Mon portfolio</h2>
+            <ul class="menu">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#timeline">Parcours</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>❤ Emmanuelle-Dominique ❤</h1>
+                <h2>Étudiante en Génie Logiciel et Administration Réseau</h2>
+                <p>Bonjour ! Je me prénomme Emmanuelle-Dominique et je suis passionnée par l'informatique. Le but de ce
+                    portfolio est de montrer mes compétences ainsi que quelques projets que j'ai pu réaliser.</p>
+                <a href="#projects" class="btn">Voir mes projets</a>
+
+                <div class="hero-content">
+                    <p>⁕Niveau:Licence1</p>
+                    <p>⁕Établissement:École supérieure de Technologie et de Management (ESTM)</p>
+                </div>
+            </div>
+            <img src="./image/profil.jpeg" alt="photo de profil">
+        </section>
+
+        <section id="about" class="about">
+            <h2>À propos de moi</h2>
+            <div class="about-text">
+                <p>Mon nom est Emmanuelle-Dominique. De nationalité Congolaise. Je suis passionnée par
+                    l'informatique et la
+                    création de sites web. Sur ce portfolio, je vous
+                    présente mes projets et mes compétences acquises durant ma formation en génie logiciel et
+                    administration réseau.</p>
+
+                <h3>Mes compétences</h3>
+                <div class="skill">
+                    <span>HTML</span>
+                    <div class="bar" style="width: 70%;">
+                        <div class="progress html"></div>
+                        <span>70%</span>
+
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>CSS</span>
+                    <div class="bar" style="width: 70%;">
+                        <div class="progress css"></div>
+                        <span>70%</span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="bar" style="width: 20%;">
+                        <div class="progress js"></div>
+                        <span>20%</span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Canvas</span>
+                    <div class="bar" style="width: 60%;">
+                        <div class="progress canvas"></div>
+                        <span>60%</span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Github</span>
+                    <div class="bar" style="width: 20%;">
+                        <div class="progress github"></div>
+                        <span>20%</span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Systemes Exploitations</span>
+                    <div class="bar" style="width: 75%;">
+                        <div class="progress se"></div>
+                        <span>75%</span>
+                    </div>
+                </div>
+
+                <section id="projects">
+                    <h2>Mes Projets</h2>
+                    <div class="projects-grid">
+                        <article class="card">
+                            <img src="./image/Lecteur multimédia.jpeg" alt="lecteur">
+                            <h3>Mon Lecteur Audio</h3>
+                            <p> Création d'un lecteur stylée pour de la musique.</p>
+                            <a href="./projets/audio/index.html" class="btn">Voir le projet</a>
+
+                        </article>
+
+                        <article class="card">
+                            <img src="./image/Le formulaire.jpeg" alt="formulaire">
+                            <h3>Formulaire</h3>
+                            <p>Formulaire d'inscription</p>
+                            <a href="./projets/formulaire/inscription.html" class="btn">Voir le projet</a>
+                        </article>
+
+                        <article class="card">
+                            <img src="./image/Mon audio.jpeg" alt="Musique">
+                            <h3>AUDIO</h3>
+                            <p> Création d'un petit fichier audio, fait avec du HTML et du CSS.</p>
+                            <a href="./projets/lecteur/index.html" class="btn">Voir le projet</a>
+                        </article>
+
+                        <article class="card">
+                            <img src="./image/stade Abdoulaye wade.jpeg" alt="Stade">
+                            <h3>Projet stade</h3>
+                            <p> Création d'un site web pour présenter le Stade Abdoulaye WADE.</p>
+                            <a href="./projets/stade/index.html" class="btn">Voir le projet</a>
+                        </article>
+
+                    </div>
+                </section>
+
+                <section id="timeline">
+                    <h2>Mon parcours</h2>
+
+                    <div class="event">
+                        <h3>2019 - 2020</h3>
+                        <p>¨Seconde C</p>
+                    </div>
+
+                    <div class="event">
+                        <h3>2020 - 2021</h3>
+                        <p>Premiere D</p>
+                    </div>
+
+                    <div class="event">
+                        <h3>2023 - 2024</h3>
+                        <p>Terminal C</p>
+                    </div>
+
+                    <div class="event">
+                        <h3>2025 - 2026</h3>
+                        <p>Licence 1 Genie logiciel et Administration réseau</p>
+                    </div>
+                </section>
+
+                <section id="contact">
+                    <h2>Me contacter</h2>
+
+                    <form>
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" placeholder="Votre nom">
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="votre@email.com">
+
+                        <label for="sujet">Sujet</label>
+                        <select id="sujet">
+                            <option>HTML</option>
+                            <option>CSS</option>
+                            <option>Autre</option>
+                        </select>
+
+                        <label for="message">Votre message</label>
+                        <textarea id="message" placeholder="Écrivez votre message ici..."></textarea>
+
+                        <button type="submit">Envoyer</button>
+                    </form>
+                </section>
+    </main>
+    <section class="Mes coordonnées">
+        <H2>Mes coordonnées</H2>
+        <p><strong>Email:</strong> emmanuelle.bernetta@gmail.com</p>
+        <p><strong>Adresse:</strong>Dakar, Sénégal</p>
+        <p><strong>Téléphone:</strong>+221781109947</p>
+    </section>
+
+    <footer>
+        <p>Emmanuelle-Dominique 2026</p>
+        <a href="#hero">Retour en haut</a>
+    </footer>
+
+</body>
+
+</html>

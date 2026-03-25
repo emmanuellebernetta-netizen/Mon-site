@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="style.css">   
+</head>
+<body>
+    <nav>
+        <a href="inscription.html">Inscription</a>
+        <a href="tableau.html">Tableau</a>
+    </nav>
+                <h1>Formulaire d'inscription</h1>
+    <form method="post" action="">
+            <fieldset>
+                <legend>Informations personnelles</legend>
+
+                <label for="prenom"> PRENOM</label><br>
+                <input type="text" name=prenom id="prenom"><br><br>
+
+                <label for="nom"> NOM</label><br>
+                <input type="text" name="nom" id="nom"> <br><br>
+
+                <label for="email">veillez entrer votre email</label> <br>
+                <input type="email" name="email" id="email"><br><br>
+
+                <input type="radio" name="homme" id="homme">
+                <label for="homme"> HOMME</label> <br><br>
+
+                <input type="radio" name="femme" id="femme">
+                <label for="femme"> FEMME</label> <br><br>
+
+                <label for="adresse"> Adresse</label> <br>
+                <select name="ville" id="ville">
+                    <option value="dakar">DAKAR</option>
+                    <option value="dakar">DAKAR</option>
+                    <option value="thies">THIES</option>
+                    <option value="dakar">DAKAR</option>
+                    <option value="thies">THIES</option>   
+                </select> <br><br>
+
+                <label for="photo de profil">Photo de profil</label><br>
+                <input type="file" name="parcour..." value="parcour..."> Aucun fichier sélctionné <br><br>
+            </fieldset> <br><br>
+
+            <fieldset>
+                
+                <form action="post"></form>
+                <legend>coordonnées</legend>
+                <label for="text">Entrez votre numéro</label> <br>
+                <input type="number" name="number" id="numéro" placeholder="ex: +221 78 110 99 47"> <br>
+                ce numero est-il sur WhatsApp?<br>
+                <input type="radio" name="oui" id="oui">
+                <label for="oui"> Oui</label> <br>
+                <input type="radio" name="non" id="non">
+                <label for="non"> Non</label> <br><br>
+            </fieldset>
+        </form>  
+</body>
+</html>

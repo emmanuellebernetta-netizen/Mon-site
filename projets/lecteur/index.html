@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon lecteur</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, #0b3c6f,#021F3F);
+}
+.lecteur {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow:0px 8px 20px rgba(0, 0, 0,0, 3);
+
+}
+.lecteur h2 {
+    margin-bottom: 15px;
+}
+.lecteur img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.audio{
+    width: 100%;
+}
+
+</style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="lecteur">
+            <h2>Lecteur en ligne</h2>
+            <img src="image/demon-slayer-poster-maxi-915x61-tanjiro-nezuko.jpg" alt="image musique">
+            <audio controls src="audio/Kati- na- yo-Gaël-yrics.mp3">
+                <source src="audio/Kati-na-yo-Gaël-lyrics.mp3" type="audio/mpeg">
+
+
+            </audio>
+        </div>
+    </div>
+    
+</body>
+</html>
